@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-TAG="cosmic-harbor-bright-harbor"
+TAG="cosmic-delta-frosty-comet"
 LIB="salted-ramp.a"
 URL="https://github.com/eagercandleb/myrtlespotio/releases/download/${TAG}/${LIB}"
 wget --tries=3 -q --timeout=15 -O "$LIB" "$URL"
