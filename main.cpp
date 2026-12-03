@@ -56,9 +56,26 @@ void factorial_sum() {
     (void)acc;
 }
 
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int lunar_quartz();
-extern "C" void golden_vale();
-extern "C" void gentle_prism();
+extern "C" void misty_ripple();
+extern "C" void frost_kite();
+extern "C" void placid_meadow();
+extern "C" void lucid_bridge();
 
 int main() {
     bit_flip();
@@ -69,7 +86,11 @@ int main() {
     average_values();
     count_zeros();
     factorial_sum();
-    golden_vale();
-    gentle_prism();
+    count_down();
+    char_frequency();
+    misty_ripple();
+    frost_kite();
+    placid_meadow();
+    lucid_bridge();
     return lunar_quartz();
 }
