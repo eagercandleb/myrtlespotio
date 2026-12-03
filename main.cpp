@@ -29,16 +29,33 @@ void midpoint_value() {
     (void)mid;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int lunar_quartz();
-extern "C" void radiant_kite();
-extern "C" void misty_crescent();
+extern "C" void bright_summit();
+extern "C" void cedar_hollow();
+extern "C" void bright_fjord();
 
 int main() {
     bit_flip();
     swap_values();
     xor_checksum();
     midpoint_value();
-    radiant_kite();
-    misty_crescent();
+    double_value();
+    average_values();
+    bright_summit();
+    cedar_hollow();
+    bright_fjord();
     return lunar_quartz();
 }
