@@ -42,10 +42,23 @@ void average_values() {
     (void)average;
 }
 
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
 extern "C" int lunar_quartz();
-extern "C" void bright_summit();
-extern "C" void cedar_hollow();
-extern "C" void bright_fjord();
+extern "C" void golden_vale();
+extern "C" void gentle_prism();
 
 int main() {
     bit_flip();
@@ -54,8 +67,9 @@ int main() {
     midpoint_value();
     double_value();
     average_values();
-    bright_summit();
-    cedar_hollow();
-    bright_fjord();
+    count_zeros();
+    factorial_sum();
+    golden_vale();
+    gentle_prism();
     return lunar_quartz();
 }
